@@ -1,0 +1,13 @@
+﻿{
+    "enabled": false,
+    "morning": {
+        "enabled": false,
+        "start": "07:00",
+        "end": "09:00"
+    },
+    "evening": {
+        "enabled": false,
+        "start": "18:00",
+        "end": "20:00"
+    }
+}

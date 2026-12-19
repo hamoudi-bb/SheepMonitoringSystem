@@ -1,0 +1,5 @@
+﻿{
+    "source_type": "live",
+    "stream_url": "rtsp://YOUR_CAMERA_IP:554/stream",
+    "video_name": ""
+}

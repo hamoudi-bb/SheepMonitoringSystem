@@ -1,0 +1,57 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Private application data
+settings.json
+schedule.json
+sheep_database.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Private videos
+videos/*
+!videos/.gitkeep
+!videos/README.md
+
+# Model files (will be handled separately)
+models/*
+!models/README.md
+!models/.gitkeep
+
+# Backups
+*_PRE_*.py
+*.bak
+*.backup
+
+# Build files
+build/
+dist/
+*.spec
+*.exe
+
+# Archives
+*.zip
+*.7z
+*.rar
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Git
+.git/
